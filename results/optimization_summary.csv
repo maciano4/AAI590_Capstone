@@ -1,0 +1,7 @@
+Model,Config,Hyperparameters,Val acc (17-20),Val macro-F1 (17-20),Refit epochs,Test acc (21-24),Test macro-F1 (21-24),Seeds
+MLP,baseline,"{""hidden_units"": [256, 128], ""dropouts"": [0.4, 0.3], ""learning_rate"": 0.001, ""l2"": 0.0}",0.47280334728033474,0.43029393450907283,8,0.415 ± 0.015,0.387 ± 0.017,5
+MLP,tuned,"{""hidden_units"": [512, 256], ""dropouts"": [0.4, 0.3], ""learning_rate"": 0.001, ""l2"": 0.001}",0.5146443514644351,0.5028917759849234,8,0.424 ± 0.024,0.407 ± 0.020,5
+CNN,baseline,"{""learning_rate"": 0.001, ""dropout"": 0.4, ""l2"": 0.0, ""spec_augment"": false}",0.13389121338912133,0.02952029520295203,5,0.153 ± 0.028,0.046 ± 0.023,3
+CNN,tuned,"{""spec_augment"": true, ""learning_rate"": 0.0003, ""l2"": 0.0001, ""dropout"": 0.4}",0.4686192468619247,0.465541945367017,29,0.437 ± 0.039,0.358 ± 0.055,3
+Transformer,baseline,"{""learning_rate"": 0.001, ""attn_dropout"": 0.1, ""dropout"": 0.4, ""spec_augment"": false}",0.25523012552301255,0.21871705551544685,5,0.365 ± 0.014,0.346 ± 0.014,3
+Transformer,tuned,"{""spec_augment"": true, ""learning_rate"": 0.001, ""dropout"": 0.4, ""attn_dropout"": 0.1}",0.4435146443514644,0.38186794097321186,10,0.392 ± 0.019,0.339 ± 0.018,3
